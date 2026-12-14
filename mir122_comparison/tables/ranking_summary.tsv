@@ -1,0 +1,2 @@
+n_input	n_modeled	n_with_primary_FDR	n_down_FDR05	n_up_FDR05	target_rank_FDR	target_rank_abs_log2FC	target_FC	target_FC_CI95_low	target_FC_CI95_high	edgeR_FDR_family
+2470	614	610	2	0	1	1	0.0972768227950328	0.0352203797353613	0.268673430672741	614

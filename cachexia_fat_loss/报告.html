@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>胃癌恶病质与皮下脂肪消耗 · GSE174128</title>
+<style>
+:root{color-scheme:light;--ink:#182f36;--sub:#475f64;--line:#cadbd7;--teal:#126458;--soft:#f1f7f5}
+*{box-sizing:border-box}body{margin:0;background:#f2f5f3;color:var(--ink);font:16px/1.72 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+main{width:min(1020px,100%);margin:auto;background:#fff;padding:32px 54px 55px}
+section+section{border-top:1px solid var(--line);margin-top:32px;padding-top:24px}
+h1{font-size:32px;line-height:1.3;letter-spacing:.01em;margin:8px 0 11px}h2{font-size:22px;line-height:1.4;margin:14px 0 5px}
+h3{font-size:17px;line-height:1.4;margin:18px 0 2px}p{margin:7px 0 11px}
+.meta,figcaption,.notes{font-size:14px;color:var(--sub)}.meta{color:var(--teal);font-weight:600;letter-spacing:.035em}
+.finding{border-left:3px solid var(--teal);background:var(--soft);padding:10px 15px;margin:16px 0}
+figure{margin:13px 0}figure img{display:block;width:100%;height:auto}figcaption{line-height:1.6;margin-top:5px}
+a{color:var(--teal);text-underline-offset:.18em}table{border-collapse:collapse;width:100%;margin:9px 0 12px;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--soft)}
+dl{margin:10px 0}dt{font-weight:650;margin-top:9px}dd{margin:2px 0 4px}.links{font-size:14px}
+@media(max-width:680px){main{padding:20px 16px 32px}h1{font-size:27px}th,td{padding:5px;font-size:13px}}
+@page{size:A4;margin:13mm 15mm 12mm}
+@media print{body{background:#fff;font-size:11.3pt;line-height:1.58}main{width:auto;padding:0}
+section{break-before:page}section:first-child{break-before:auto}section+section{margin:0;padding:0;border:0}
+h1{font-size:22pt}h2{font-size:15pt;margin:8px 0 4px}h3{font-size:11.4pt;margin-top:10px}
+p{margin:4px 0 7px}.finding{margin:9px 0;padding:6px 10px}.meta,figcaption,.notes{font-size:10pt}
+.links,.print-hide{display:none}figure{margin:8px 0}figure,table{break-inside:avoid}
+th,td{padding:4px 6px}table{font-size:10pt}a{text-decoration:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head>
+<body><main>
+<section>
+<div class="meta">GSE174128　·　胃癌患者腹部皮下脂肪　·　研究报告</div>
+<h1>肿瘤恶病质患者的皮下脂肪面积较小，<br>胃癌患者的转录组提示哪些机制？</h1>
+<p>皮下脂肪储存的甘油三酯若持续净流失，脂肪面积可随之下降。这里从患者的影像表型出发，检验脂滴内甘油三酯分解增强、脂肪酸或甘油三酯合成减弱这两种解释，并考察脂肪酸释放后参与氧化的转录特征。</p>
+<h2>人体表型与脂解候选 circPTK2</h2>
+<p>原研究在接受胃切除术的 90 名消化道肿瘤患者中测量第三腰椎（L3）层面皮下脂肪面积。恶病质组为 <b>99.90 ± 53.09 cm²</b>（42 人），非恶病质组为 <b>126.74 ± 61.50 cm²</b>（48 人）。两组均值相差 <b>26.84 cm²</b>，恶病质组低 <b>21.2%</b>。这项横断面比较回答的是手术期两组脂肪面积有多大差异。<a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC8365522.1/mmc1.docx">原研究补充表 S1</a></p>
+<figure><a href="figures/phenotype_circptk2.pdf"><img src="figures/phenotype_circptk2.png" alt="L3 皮下脂肪面积的两组均值与标准差，以及两批测序样本的逐人 circPTK2 表达"></a>
+<figcaption>图 1　左图为原文临床队列汇总，右侧两图为本次按反向剪接位点提取的 GEO 表达。公开资料未给出每个测序样本对应的 CT 面积，两部分分别作组间比较。</figcaption></figure>
+<p><b>为什么看 circPTK2？</b> 原作者在患者皮下脂肪中用 qRT-PCR 观察到该环状 RNA 升高，其表达与体重下降幅度正相关（Spearman <i>r</i> = 0.504）。在培养的脂肪细胞中，提高 circPTK2 后，脂滴染色减少，培养液中游离脂肪酸增加。后者为脂解机制提供了实验依据。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8365522/">Ding 等，图 1、图 2 与表 2</a></p>
+<p><b>公开测序能看到多少？</b> 锁定原论文的 <b>hsa_circ_0005982</b>。第一批中 3 例恶病质患者的表达均高于 3 例非恶病质患者，均值为 <b>0.166 对 0.035 RPM</b>，双侧精确置换 <i>P</i> = 0.100。第二批 3 对 2 例的效应同向（edgeR log₂FC = <b>+0.36</b>，<i>P</i> = 0.390）。该位点由原研究选出，两批的统计证据都有限。<span class="links"><a href="tables/circPTK2_samples.tsv">11 例位点表达</a> · <a href="tables/circPTK2_models.tsv">分批检验</a></span></p>
+</section>
+<section>
+<div class="meta">GSE174128　·　组织 mRNA</div>
+<h2>脂解调控基因 SORL1 下调，脂肪酸 β 氧化呈集合水平变化</h2>
+<p>11 例男性胃癌患者中，恶病质组 6 例、非恶病质组 5 例。以下表达效应均为恶病质组相对非恶病质组，合并模型校正 GEO 提交批次。</p>
+<figure><a href="figures/cachexia_evidence.pdf"><img src="figures/cachexia_evidence.png" alt="脂肪酸β氧化的富集曲线和72个成员的效应，SORL1的逐人表达及模型比较"></a>
+<figcaption>图 2　A、B 展示 GO 脂肪酸 β 氧化基因集在全转录组排序中的位置与成员效应。C、D 展示 SORL1 的逐人表达、组间效应与敏感性分析。</figcaption></figure>
+<h3>SORL1 将组间差异与胰岛素抑制脂解的机制联系起来</h3>
+<p>在原主模型的 54 个差异基因中，SORL1 命中预设的甘油三酯分解调控注释。其 <b>log₂FC = −1.15</b>（95% CI −1.73 至 −0.56，全转录组 FDR = <b>0.0439</b>）。按未收缩模型估计，恶病质组平均表达约为对照组的 45%。两个批次的点估计均为负。改用 edgeR 后 FDR = 0.515，剔除 CAC2 后 FDR = 0.114。脂肪细胞实验显示 SORLA 促进胰岛素受体回到细胞膜，增强胰岛素对脂解的抑制。这一方向提示，恶病质组皮下脂肪的抗脂解调控可能减弱。<a href="https://www.jci.org/articles/view/84708">Schmidt 等，JCI</a></p>
+<h3>β 氧化信号集中在第一批样本</h3>
+<p><b>GO:0006635</b> 的 72 个成员中有 53 个呈正向效应，37 个构成富集曲线峰值前的核心子集，包括 ETFB、HADHB、ECI2。上述三个基因各自的全转录组 FDR 均大于 0.05。合并 GSEA 为 <b>NES +2.05，FDR 0.00020</b>，扩大到 5,838 个 GO 生物过程校正后仍显著（FDR 0.00032）。但第二批单独分析为 NES −0.62，去掉 CAC2 后为 +1.10（FDR 0.630），考虑基因间相关性的 CAMERA 检验为 FDR 0.930。<b>脂肪酸氧化是底物利用的线索，脂滴水解和氧化通量仍需直接测量。</b></p>
+</section>
+<section>
+<div class="meta">GSE174128　·　直接机制检验与方法</div>
+<h2>脂滴分解增强、脂质合成下降的假设获得了多少支持？</h2>
+<p>为回答这两个直接关系脂肪储量的问题，按甘油三酯分解、甘油三酯合成及脂肪酸合成的定义提取原检验结果。表中使用同一合并样本的 DESeq2 排序，FDR 沿用全部 29 条预设可检验通路的 BH 校正。</p>
+<table><thead><tr><th>生物学过程</th><th>预期方向</th><th>观察到的 NES</th><th>FDR</th></tr></thead><tbody>
+<tr><td>甘油三酯分解（GO:0019433）</td><td>升高</td><td>−1.51</td><td>0.127</td></tr>
+<tr><td>甘油三酯合成（Reactome）</td><td>降低</td><td>−0.68</td><td>0.963</td></tr>
+<tr><td>脂肪酸合成（GO:0006633）</td><td>降低</td><td>−0.90</td><td>0.892</td></tr>
+</tbody></table>
+<p>在显著上调基因中，GO 甘油三酯分解的过度富集分析（ORA）命中 <b>0 个</b>，GO BP FDR = 1。经典脂解酶 <i>PNPLA2</i>（ATGL）、<i>LIPE</i>（HSL）、<i>MGLL</i> 的 log₂FC 分别为 +0.20、+0.10、−0.01，FDR 均 ≥ 0.93。去掉 CAC2 后，甘油三酯分解基因集甚至偏向非恶病质组（NES −1.76，FDR 0.036）。这个 GO 集合含调控基因，表达方向不能直接换算为酶活性。<span class="links"><a href="tables/direct_lipid_pathway_sensitivity.tsv">直接机制检验结果</a></span></p>
+<div class="finding"><b>研究结论</b><br>胃癌恶病质组的皮下脂肪面积较小。两条脂解调控线索与这一表型相容。circPTK2 的方向与原研究功能实验一致，SORL1 的下降提示胰岛素对脂解的抑制可能减弱。关于经典脂解酶普遍上调、脂质合成通路显著下调，以及个体皮下脂肪流失速度，当前队列仍缺乏直接证据。</div>
+<h3>样本与统计口径</h3>
+<dl class="notes"><dt>临床表型</dt><dd>临床队列按过去 6 个月体重减少超过 5% 定义恶病质。皮下脂肪面积来自原论文补表 S1，数值为均值 ± SD。原表报告 <i>P</i> = 0.013。用公开汇总值近似重算 Welch 检验得 <i>P</i> ≈ 0.029，原始个体值未公开。两者均低于 0.05。百分差以非恶病质组均值为分母。</dd>
+<dt>环状 RNA</dt><dd>从同一 GEO 条目补取 11 份 circRNA 表，按 circBase ID 和首批标注的双端坐标及链向对齐反向剪接位点。2021 年为 RPM，双侧精确检验枚举所有 20 种分组。2022 年为整数计数，剔除一个无关的重复位点，采用 edgeR 低计数过滤、TMM 归一化及稳健准似然检验（436 个受检位点，circPTK2 的 FDR = 0.988）。两批分开估计。</dd>
+<dt>mRNA 与富集</dt><dd>沿用 11 例原始计数及 DESeq2 的提交批次加分组模型。基因 FDR 沿用全转录组校正。GSEA 以 15,095 个唯一 Entrez 基因的带符号 Wald 统计量排序，正 NES 表示基因集偏向恶病质端。另以 edgeR 排序与 CAMERA 作同样本复核。ORA 对各方向的 5,703 个 GO BP 条目校正。恶病质组均为 III 期，非恶病质组均为 II 期，无法从当前设计拆分分期效应。整体组织同时包含脂肪细胞和其他细胞。</dd></dl>
+<p class="notes">数据与文献　<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174128">NCBI GEO GSE174128</a> · <a href="https://doi.org/10.1016/j.molmet.2021.101310">Ding 等，Molecular Metabolism 2021</a> · <a href="https://doi.org/10.1172/JCI84708">Schmidt 等，JCI 2016</a></p>
+<p class="links">复算材料　<a href="check_circptk2.R">circPTK2 分析脚本</a> · <a href="check_beta_oxidation.R">GSEA 敏感性脚本</a> · <a href="tables/beta_oxidation_sensitivity.tsv">β 氧化分批结果</a> · <a href="tables/beta_oxidation_all_GO_BP.tsv">全 GO 校正</a> · <a href="../inputs/lipid_metabolism/tables/transcriptome_FDR05_lipid_annotated.tsv">SORL1 全部效应</a> · <a href="make_clinical_figure.R">图 1 脚本</a> · <a href="make_figure.R">图 2 脚本</a> · <a href="tables/circPTK2_inputs.tsv">GEO 环状 RNA 原表与校验值</a> · <a href="../inputs/tables/sample_manifest.tsv">样本注释</a></p>
+<details class="print-hide notes"><summary>用 R 复算本报告</summary><p>在本报告所在目录运行以下命令。脚本读取上一级的 GSE174128 计数、模型结果及固定版本的功能注释。若使用此前的独立 R 软件包库，可先设置 <code>GSE174128_R_LIB</code>。全 GO 检验输出与 29 条通路的分批结果分别保存。</p><pre>Rscript --vanilla check_circptk2.R
+Rscript --vanilla check_beta_oxidation.R
+Rscript --vanilla check_beta_oxidation.R --whole-bp-only
+Rscript --vanilla make_clinical_figure.R
+Rscript --vanilla make_figure.R</pre></details>
+</section></main></body></html>

@@ -1,0 +1,3 @@
+submission	n_CAC	n_NCAC	mean_CAC	mean_NCAC	mean_unit	contrast	estimate	test	p_value	BH_FDR	BH_family_size
+2021	3	3	0.166423240333333	0.035426888	deposited RPM	difference in mean RPM	0.130996352333333	two-sided exact permutation; all 20 group assignments	0.1	NA	NA
+2022	3	2	807.870841570539	623.02744231576	TMM-normalized CPM	edgeR log2FC	0.360506947500476	two-sided edgeR robust quasi-likelihood F test	0.390407815536178	0.98752831625869	436

@@ -1,0 +1,12 @@
+gsm	file	bytes	md5	source_url
+GSM5287691	data/circrna/GSM5287691_cachexia1_circRNA_RPM_anno.txt.gz	217501	1421073a0c9270bd82244e685a606cdf	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5287nnn/GSM5287691/suppl/GSM5287691_cachexia1_circRNA_RPM_anno.txt.gz
+GSM5287692	data/circrna/GSM5287692_cachexia2_circRNA_RPM_anno.txt.gz	218866	38bb88196c8417f95c1a1c1045e366c4	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5287nnn/GSM5287692/suppl/GSM5287692_cachexia2_circRNA_RPM_anno.txt.gz
+GSM5287693	data/circrna/GSM5287693_cachexia3_circRNA_RPM_anno.txt.gz	220547	83c5537f5416af784b1f77d9915ee8a3	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5287nnn/GSM5287693/suppl/GSM5287693_cachexia3_circRNA_RPM_anno.txt.gz
+GSM5287694	data/circrna/GSM5287694_noncachexia1_circRNA_RPM_anno.txt.gz	218784	db41ef4ffe7abdbf36d142e1605da265	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5287nnn/GSM5287694/suppl/GSM5287694_noncachexia1_circRNA_RPM_anno.txt.gz
+GSM5287695	data/circrna/GSM5287695_noncachexia2_circRNA_RPM_anno.txt.gz	217959	2f07ac7d1e0ff36c4422feb4e478394b	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5287nnn/GSM5287695/suppl/GSM5287695_noncachexia2_circRNA_RPM_anno.txt.gz
+GSM5287696	data/circrna/GSM5287696_noncachexia3_circRNA_RPM_anno.txt.gz	217431	1e6e996c5b27f486e584df29a8d207c4	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5287nnn/GSM5287696/suppl/GSM5287696_noncachexia3_circRNA_RPM_anno.txt.gz
+GSM6696662	data/circrna/GSM6696662_cachexia4_circRNA_counts_anno.txt.gz	127946	f98c201482c690ea5bab077412ce1bb5	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6696nnn/GSM6696662/suppl/GSM6696662_cachexia4_circRNA_counts_anno.txt.gz
+GSM6696663	data/circrna/GSM6696663_cachexia5_circRNA_counts_anno.txt.gz	128651	1fdeeb260708fbf0dc0b974b29c096d0	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6696nnn/GSM6696663/suppl/GSM6696663_cachexia5_circRNA_counts_anno.txt.gz
+GSM6696664	data/circrna/GSM6696664_cachexia6_circRNA_counts_anno.txt.gz	129702	d5e3f7e3c3b9ab2534545d51efde4057	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6696nnn/GSM6696664/suppl/GSM6696664_cachexia6_circRNA_counts_anno.txt.gz
+GSM6696665	data/circrna/GSM6696665_noncachexia4_circRNA_counts_anno.txt.gz	127949	86ad69d9c6592ac277a6f21c518280b2	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6696nnn/GSM6696665/suppl/GSM6696665_noncachexia4_circRNA_counts_anno.txt.gz
+GSM6696666	data/circrna/GSM6696666_noncachexia5_circRNA_counts_anno.txt.gz	129351	d06ae41e63785aba9530e6faa44e6a6c	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6696nnn/GSM6696666/suppl/GSM6696666_noncachexia5_circRNA_counts_anno.txt.gz

@@ -1,0 +1,3 @@
+group	n	measurement	mean_cm2	sd_cm2	source_reported_p	source_table	source_url
+NCAC	48	L3 subcutaneous fat area	126.74	61.50	0.013	Table S1	https://pmc-oa-opendata.s3.amazonaws.com/PMC8365522.1/mmc1.docx
+CAC	42	L3 subcutaneous fat area	99.90	53.09	0.013	Table S1	https://pmc-oa-opendata.s3.amazonaws.com/PMC8365522.1/mmc1.docx

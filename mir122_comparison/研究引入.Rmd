@@ -1,0 +1,39 @@
+# 胃癌恶病质皮下脂肪中的成熟 miR-122-5p
+
+**在 GSE174128 的 6 份腹部皮下脂肪样本中，恶病质组 miR-122-5p 表达约为非恶病质胃癌组的 9.7%**（DESeq2 估计，95% Wald 区间 3.5%–26.9%）。在获得全库 FDR 的 610 个 miRNA 条目中，其 FDR 最低，未收缩 log₂FC 的绝对值也最大。另一个显著差异是 miR-1-3p 下调。显著上调的条目数为 0（FDR < 0.05）。[GEO 数据](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174128)
+
+[![miR-122-5p 在全库差异、逐人表达及五项比较中的位置](figures/miR122_comparison.png)](figures/miR122_comparison.pdf)
+
+## 五种成熟 miRNA 为什么适合比较
+
+各项结果来自相同的 6 人、相同的小 RNA 文库和相同的差异模型。全库排名先于展示对象的选择，表中 FDR 沿用全库校正。
+
+```{r panel_table, echo=FALSE, results='asis'}
+shown <- comparators[match(panel, comparators$miRNA), ]
+rationale <- c("成熟 5p 链，研究候选", "另一项达到全库 FDR 阈值的 miRNA",
+               "绝对效应排名第二，可对照估计的不确定性", "原队列研究的脂肪细胞分化候选",
+               "人体恶病质皮下脂肪研究的脂解候选", "同一脂解研究报告的皮下脂肪差异候选")
+display <- data.frame(
+  RNA = sub("^hsa-", "", shown$miRNA),
+  log2FC = sprintf("%+.2f", shown$log2FC),
+  CI95 = sprintf("[%.2f, %.2f]", shown$CI95_low, shown$CI95_high),
+  FDR = sprintf("%.4f", shown$FDR),
+  basis = rationale)
+knitr::kable(display, format = "pipe",
+             col.names = c("成熟 miRNA", "log₂FC", "95% Wald 区间", "全库 FDR", "纳入理由"),
+             align = c("l", "r", "r", "r", "l"))
+```
+
+Sun 等在原研究后续 qPCR 和细胞实验中重点研究了 miR-410-3p 对脂肪细胞分化的作用。Kulyté 等在人腹部皮下脂肪研究中发现 miR-378 与受刺激的脂解有关，也报告了 miR-483-5p 的表达变化。这些结果提供选择对照的生物学依据。附表保留 Sun 等补表 S5 的全部 11 个候选及本次新增的比较对象。[Sun 等原研究，图 1 和表 S5](https://doi.org/10.1186/s12944-021-01530-9) · [Kulyté 等人体皮下脂肪研究](https://pubmed.ncbi.nlm.nih.gov/24326420/) · [完整候选对比](tables/literature_and_effect_comparators.tsv)
+
+## 可直接用于开题的研究引入
+
+> 胃癌相关恶病质伴随皮下脂肪消耗，已有研究提示 miRNA 可参与脂肪细胞分化和脂解调控。我们重分析了胃癌患者腹部皮下脂肪的小 RNA 测序数据，发现 3 例恶病质患者的 miR-122-5p 表达均低于 3 例非恶病质患者。在 610 个获得多重校正结果的条目中，miR-122-5p 的差异幅度最大，FDR 最低（log₂FC = −3.36，FDR = 0.0042）。基于这一观察，我们将 miR-122-5p 列为候选，拟检验其降低是否与皮下脂肪消耗程度相关，以及这一变化是否影响脂肪细胞的甘油三酯储存与分解。
+
+## 结果的适用范围
+
+- **逐人证据。** miR-122-5p 原始计数在 CAC1–3 中为 136、16、264，在 NCAC1–3 中为 1007、2102、1133。归一化后，CAC 三人的范围为 19.6–243.1，NCAC 为 950.3–2110.5。成熟 miR-122-3p 在 6 例中合计 4 条读数，因低计数被过滤。本报告的效应指成熟 **5p** 链。[逐人原始与归一化计数](tables/sample_expression.tsv) · [miRBase 成熟 5p 条目](https://mirbase.org/mature/MIMAT0000421)
+- **检验与排名。** 输入包含 2,470 个定量条目，包括已有注释和预测条目。过滤低计数后保留 614 个，DESeq2 为 610 个给出 FDR，这 610 个是上述两种排名的分母。主模型按 CAC 相对 NCAC 建模，使用正计数法估计文库大小因子。改用 TMM 归一化和 edgeR 稳健准似然检验后，miR-122-5p 的效应为 **−3.29**，方向一致，FDR = **0.251**。这一复核使用相同样本。[全库结果与两种模型](tables/all_miRNA_ranks.tsv) · [排名与样本数](tables/ranking_summary.tsv)
+- **研究范围。** 两组各 3 人，均为男性。CAC 均为 III 期，NCAC 均为 II 期，分期与恶病质的效应无法拆分。公开数据没有逐人配对的皮下脂肪面积，不能从本队列估计 miR-122-5p 与脂肪流失量的关联。Krauss 等另一项消化道肿瘤患者研究也检测了皮下脂肪，其 miR-122-5p 组间差异未达显著。组织内作用和不同患者群的可重复性仍是待检验的问题。[GEO 分组](../inputs/tables/sample_manifest.tsv) · [Krauss 等，皮下脂肪结果](https://doi.org/10.1002/jcsm.13224)
+
+[矢量图 PDF](figures/miR122_comparison.pdf) · [300 dpi PNG](figures/miR122_comparison.png) · [比较分析 R 脚本](compare_miRNAs.R) · [绘图 R 脚本](plot_comparison.R)
