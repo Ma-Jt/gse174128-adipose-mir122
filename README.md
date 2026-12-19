@@ -1,5 +1,23 @@
 # GSE174128 · 皮下脂肪消耗与 miRNA 比较
 
+**[下载报告 PDF ↓](https://github.com/Ma-Jt/gse174128-adipose-mir122/releases/latest/download/GSE174128-Adipose.pdf)**　·　[查看 Releases](https://github.com/Ma-Jt/gse174128-adipose-mir122/releases/latest)
+
+**GSE174128-Adipose.pdf**（1.5 MiB）　下载后用 PDF 阅读器直接打开，无需解压。
+
+[![皮下脂肪面积与 circPTK2 表达](cachexia_fat_loss/figures/phenotype_circptk2.png)](cachexia_fat_loss/figures/phenotype_circptk2.png)
+
+## 阅读提示
+
+三页 PDF 汇集皮下脂肪表型、circPTK2 表达和脂质氧化相关图表。
+
+主报告与 miRNA 比较专题共用部分数据。查看单个 miRNA 时，可对照下方专题图和[逐样本表](mir122_comparison/tables/sample_expression.tsv)。
+
+| 脂质氧化相关图表 | miRNA 表达比较 |
+| :---: | :---: |
+| [![脂质氧化相关图表](cachexia_fat_loss/figures/cachexia_evidence.png)](cachexia_fat_loss/figures/cachexia_evidence.png) | [![miRNA 表达比较](mir122_comparison/figures/miR122_comparison.png)](mir122_comparison/figures/miR122_comparison.png) |
+
+## 原始文档与数据
+
 - 分析助手为 `gpt-6.2-astra`
 - 产出主题为皮下脂肪消耗、脂质氧化、circPTK2 及 miR-122-5p 的表达比较
 

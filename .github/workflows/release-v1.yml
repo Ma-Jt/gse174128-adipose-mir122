@@ -1,0 +1,42 @@
+name: Publish v1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-v1.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'Ma-Jt/gse174128-adipose-mir122' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the finished file and publish the first stable release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v1.0.0 -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'v1.0.0 already exists. Leaving it intact.'
+            exit 0
+          fi
+          curl --fail --silent --show-error --retry 3 -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/cachexia_fat_loss/%E6%81%B6%E7%97%85%E8%B4%A8%E7%9A%AE%E4%B8%8B%E8%84%82%E8%82%AA%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf?ref=$GITHUB_SHA" > 'GSE174128-Adipose.pdf'
+          echo '7110da2611fa062e57fc5d4ffaafcfa3ca41b4d089b7a7ff508b311bd647af70  GSE174128-Adipose.pdf' | sha256sum --check
+          cat > notes.md <<'NOTES'
+          **[GSE174128-Adipose.pdf](https://github.com/Ma-Jt/gse174128-adipose-mir122/releases/download/v1.0.0/GSE174128-Adipose.pdf)**（1.5 MiB）
+          
+          下载后用 PDF 阅读器直接打开，无需解压。
+          
+          三页 PDF 汇集皮下脂肪表型、circPTK2 表达和脂质氧化相关图表。
+          
+          [图文介绍](https://github.com/Ma-Jt/gse174128-adipose-mir122#readme)
+          
+          <details><summary>SHA-256</summary>
+          
+          `7110da2611fa062e57fc5d4ffaafcfa3ca41b4d089b7a7ff508b311bd647af70`
+          
+          </details>
+          NOTES
+          gh release create v1.0.0 'GSE174128-Adipose.pdf' --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'GSE174128 · 皮下脂肪消耗与 miRNA 比较 · v1.0.0' --notes-file notes.md
